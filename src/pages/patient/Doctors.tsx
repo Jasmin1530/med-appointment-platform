@@ -10,8 +10,8 @@ export default function DoctorsPage() {
         <div className="container py-8 mx-auto px-4">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
                 <div>
-                    <h1 className="text-3xl font-bold tracking-tight">Find a Doctor</h1>
-                    <p className="text-muted-foreground">Book an appointment with top specialists.</p>
+                    <h1 className="text-3xl font-bold tracking-tight text-white">Find a Doctor</h1>
+                    <p className="text-blue-100">Book an appointment with top specialists.</p>
                 </div>
 
                 <div className="flex gap-2 w-full md:w-auto">

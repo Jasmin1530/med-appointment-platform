@@ -7,7 +7,7 @@ import React from 'react';
 
 export default function AdminDashboard() {
     return (
-        
+
         <div className="space-y-6">
             <div className="flex items-center justify-between">
                 <h1 className="text-3xl font-bold tracking-tight">Admin Overview</h1>
@@ -22,26 +22,26 @@ export default function AdminDashboard() {
             </div>
 
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-7">
-                <Card className="col-span-4">
+                <Card className="col-span-4 bg-white/90 dark:bg-slate-950/60 backdrop-blur-sm border-none shadow-sm">
                     <CardHeader>
-                        <CardTitle>Recent Appointments</CardTitle>
+                        <CardTitle className="text-slate-900 dark:text-white">Recent Appointments</CardTitle>
                     </CardHeader>
                     <CardContent>
                         <RecentAppointments />
                     </CardContent>
                 </Card>
-                <Card className="col-span-3">
+                <Card className="col-span-3 bg-white/90 dark:bg-slate-950/60 backdrop-blur-sm border-none shadow-sm">
                     <CardHeader>
-                        <CardTitle>Clinic Activity</CardTitle>
+                        <CardTitle className="text-slate-900 dark:text-white">Clinic Activity</CardTitle>
                     </CardHeader>
                     <CardContent>
                         <div className="space-y-4">
                             <div className="flex items-center">
                                 <div className="ml-4 space-y-1">
-                                    <p className="text-sm font-medium leading-none">New Doctor Registered</p>
-                                    <p className="text-sm text-muted-foreground">Dr. Alice wandered in.</p>
+                                    <p className="text-sm font-medium leading-none text-slate-800 dark:text-slate-200">New Doctor Registered</p>
+                                    <p className="text-sm text-slate-500 dark:text-slate-400">Dr. Alice wandered in.</p>
                                 </div>
-                                <div className="ml-auto font-medium text-xs text-muted-foreground">2m ago</div>
+                                <div className="ml-auto font-medium text-xs text-slate-400 dark:text-slate-500">2m ago</div>
                             </div>
                             {/* More activity items... */}
                         </div>
@@ -54,14 +54,14 @@ export default function AdminDashboard() {
 
 function StatCard({ title, value, icon, description }: { title: string; value: string; icon: React.ReactNode; description: string }) {
     return (
-        <Card>
+        <Card className="bg-white/90 dark:bg-slate-950/60 backdrop-blur-sm border-none shadow-sm">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-                <CardTitle className="text-sm font-medium">{title}</CardTitle>
+                <CardTitle className="text-sm font-medium text-slate-700 dark:text-slate-200">{title}</CardTitle>
                 {icon}
             </CardHeader>
             <CardContent>
-                <div className="text-2xl font-bold">{value}</div>
-                <p className="text-xs text-muted-foreground">{description}</p>
+                <div className="text-2xl font-bold text-slate-900 dark:text-white">{value}</div>
+                <p className="text-xs text-slate-500 dark:text-slate-400">{description}</p>
             </CardContent>
         </Card>
     )

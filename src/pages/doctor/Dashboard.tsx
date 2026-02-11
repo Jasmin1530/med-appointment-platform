@@ -51,13 +51,13 @@ export default function DoctorDashboard() {
             </div>
 
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-                <StatCard title="Total Patients" value="12" icon={<User className="h-4 w-4 text-muted-foreground" />} />
-                <StatCard title="Upcoming" value="8" icon={<Calendar className="h-4 w-4 text-muted-foreground" />} />
-                <StatCard title="Completed" value="3" icon={<CheckCircle className="h-4 w-4 text-muted-foreground" />} />
-                <StatCard title="Cancelled" value="1" icon={<XCircle className="h-4 w-4 text-muted-foreground" />} />
+                <StatCard title="Total Patients" value="12" icon={<User className="h-4 w-4 text-blue-900 dark:text-blue-400" />} />
+                <StatCard title="Upcoming" value="8" icon={<Calendar className="h-4 w-4 text-blue-900 dark:text-blue-400" />} />
+                <StatCard title="Completed" value="3" icon={<CheckCircle className="h-4 w-4 text-blue-900 dark:text-blue-400" />} />
+                <StatCard title="Cancelled" value="1" icon={<XCircle className="h-4 w-4 text-blue-900 dark:text-blue-400" />} />
             </div>
 
-            <Card>
+            <Card className="bg-white/80 dark:bg-slate-950/50 backdrop-blur-lg border-none shadow-lg">
                 <CardHeader>
                     <CardTitle>Appointments</CardTitle>
                 </CardHeader>
@@ -115,7 +115,7 @@ export default function DoctorDashboard() {
 
 function StatCard({ title, value, icon }: { title: string; value: string; icon: React.ReactNode }) {
     return (
-        <Card>
+        <Card className="bg-white/80 dark:bg-slate-950/50 backdrop-blur-lg border-none shadow-md hover:shadow-xl transition-all">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                 <CardTitle className="text-sm font-medium">{title}</CardTitle>
                 {icon}

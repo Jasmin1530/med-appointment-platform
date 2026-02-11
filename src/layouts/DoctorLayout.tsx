@@ -37,7 +37,7 @@ export default function DoctorLayout(): JSX.Element {
   return (
     <div className="flex min-h-screen">
       {/* ───────────── Sidebar ───────────── */}
-      <aside className="w-64 bg-slate-900 text-white flex flex-col h-screen">
+      <aside className="w-64 bg-slate-900 text-white flex flex-col min-h-screen hidden md:flex shrink-0">
         {/* App Title */}
         <div className="p-6">
           <h2 className="text-xl font-bold tracking-tight">
@@ -94,7 +94,7 @@ export default function DoctorLayout(): JSX.Element {
 
       {/* ───────────── Main Content ───────────── */}
       <main className="flex-1">
-        <header className="flex h-16 items-center border-b bg-background px-6">
+        <header className="flex h-16 items-center border-b bg-white/10 backdrop-blur-md px-6 sticky top-0 z-10">
           <h1 className="text-lg font-semibold">Dashboard</h1>
 
           <div className="ml-auto flex items-center gap-4">

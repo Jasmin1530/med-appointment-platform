@@ -6,12 +6,12 @@ import { CalendarCheck, ShieldCheck, Clock, Star, UserCheck, Activity } from "lu
 
 export default function LandingPage() {
     return (
-        <div className="min-h-screen flex flex-col bg-background font-sans">
+        <div className="min-h-screen flex flex-col font-sans">
             <PublicNavbar />
 
             <main className="flex-1">
                 {/* Hero Section */}
-                <section className="relative overflow-hidden py-20 lg:py-32 bg-gradient-to-b from-primary/5 to-background">
+                <section className="relative overflow-hidden py-20 lg:py-32">
                     <div className="container mx-auto px-4 text-center">
                         <div className="inline-flex items-center rounded-full border px-4 py-1.5 text-sm font-medium bg-background text-primary mb-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
                             <span className="flex h-2 w-2 rounded-full bg-primary mr-2"></span>
@@ -24,7 +24,7 @@ export default function LandingPage() {
                             </h1>
                         </div>
 
-                        <p className="mx-auto max-w-2xl text-xl text-muted-foreground mb-10 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-100">
+                        <p className="mx-auto max-w-2xl text-xl text-blue-100 mb-10 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-100">
                             Skip the phone calls and waiting rooms. Find verified specialists, read real reviews, and book instantly.
                         </p>
 
@@ -44,7 +44,7 @@ export default function LandingPage() {
                 </section>
 
                 {/* Trust Signals */}
-                <section className="border-y bg-muted/30 py-12">
+                <section className="border-y bg-white/10 backdrop-blur-sm py-12">
                     <div className="container mx-auto px-4">
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
                             {/* Placeholders for logos/trust signals */}
@@ -68,10 +68,10 @@ export default function LandingPage() {
                 <section className="py-24">
                     <div className="container mx-auto px-4">
                         <div className="text-center mb-16">
-                            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">
+                            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4 text-white">
                                 Healthcare, minus the headache
                             </h2>
-                            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+                            <p className="text-lg text-blue-100 max-w-2xl mx-auto">
                                 We've removed the barriers standing between you and the care you need.
                             </p>
                         </div>
@@ -97,7 +97,7 @@ export default function LandingPage() {
                 </section>
 
                 {/* Final CTA */}
-                <section className="py-24 bg-primary text-primary-foreground">
+                <section className="py-24 bg-primary/90 text-primary-foreground backdrop-blur-sm">
                     <div className="container mx-auto px-4 text-center">
                         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-6">
                             Ready to take control of your health?

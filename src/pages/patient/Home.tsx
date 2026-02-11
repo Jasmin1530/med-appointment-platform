@@ -11,9 +11,7 @@ export default function Home() {
 
       {/* ================= HERO SECTION ================= */}
       <section className="relative overflow-hidden">
-        {/* Gradient Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-sky-500 via-blue-600 to-teal-500 opacity-95" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.25),transparent_60%)]" />
+
 
         <div className="relative container mx-auto max-w-7xl px-6 py-24 lg:py-36 grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
 
@@ -81,10 +79,11 @@ export default function Home() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <h2 className="text-3xl font-bold tracking-tight text-blue-800">
+          <h2 className="text-3xl font-bold tracking-tight text-white">
             Why Choose Us?
           </h2>
-          <p className="text-muted-foreground mt-2">
+          <p className="text-blue-50 mt-2">
+
             Designed for your convenience and health.
           </p>
         </motion.div>

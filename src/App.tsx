@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route, Navigate, Outlet } from 'react-router-dom';
 import LoginPage from '@/pages/Login';
 import LandingPage from '@/pages/LandingPage';
-import AboutPage from '@/pages/About'; 
+import AboutPage from '@/pages/About';
 
 
 // Patient Pages
@@ -19,6 +19,8 @@ import AdminLayout from '@/layouts/AdminLayout';
 import DoctorDashboard from '@/pages/doctor/Dashboard';
 import AdminDashboard from '@/pages/admin/Dashboard';
 import AdminDoctorsPage from '@/pages/admin/Doctors';
+import AdminSettings from '@/pages/admin/Settings';
+import DoctorSchedule from '@/pages/doctor/Schedule';
 
 import { useAuth } from '@/context/auth-context';
 
@@ -56,6 +58,7 @@ export default function App() {
                 <Route element={<ProtectedRoute allowedRoles={['doctor']} />}>
                     <Route element={<DoctorLayout />}>
                         <Route path="/doctor/dashboard" element={<DoctorDashboard />} />
+                        <Route path="/doctor/schedule" element={<DoctorSchedule />} />
                     </Route>
                 </Route>
 
@@ -64,6 +67,7 @@ export default function App() {
                     <Route element={<AdminLayout />}>
                         <Route path="/admin/dashboard" element={<AdminDashboard />} />
                         <Route path="/admin/doctors" element={<AdminDoctorsPage />} />
+                        <Route path="/admin/settings" element={<AdminSettings />} />
                     </Route>
                 </Route>
 

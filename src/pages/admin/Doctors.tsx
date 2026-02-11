@@ -16,7 +16,7 @@ export default function AdminDoctorsPage() {
                 </Button>
             </div>
 
-            <div className="rounded-md border bg-card">
+            <div className="rounded-md border bg-white/90 dark:bg-slate-950/60 backdrop-blur-sm shadow-sm">
                 <Table>
                     <TableHeader>
                         <TableRow>

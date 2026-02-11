@@ -18,7 +18,7 @@ export default function AdminLayout() {
         { name: "Dashboard", href: "/admin/dashboard", icon: <LayoutDashboard className="h-4 w-4" /> },
         { name: "Doctors", href: "/admin/doctors", icon: <Users className="h-4 w-4" /> },
         { name: "Appointments", href: "/admin/dashboard", icon: <Calendar className="h-4 w-4" /> }, // Reuse for now
-        { name: "Settings", href: "/admin/dashboard", icon: <Settings className="h-4 w-4" /> },
+        { name: "Settings", href: "/admin/settings", icon: <Settings className="h-4 w-4" /> },
     ];
 
     return (
